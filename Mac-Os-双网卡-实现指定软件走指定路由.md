@@ -1,5 +1,5 @@
 公司上了上网行为管理系统，导致了网易音乐这些听歌软件全部跪了 -_- 但是留了一个访客wifi 只是做了流量限制 没有做访问限制
-导致了小伙伴们频繁的切换wifi ... 下载工具切回内网wifi，听歌切到访客wifi  这操作太tmd磨人了
+导致了小伙伴们频繁的切换wifi ... 下载工具，访问内网服务需要切回内网wifi，听歌切到访客wifi， 这操作太tmd磨人了
 正好我有个外接有线的usb网卡 大致的思路就是默认流量走usb网卡路由网关，指定app走访客wifi路由网关
 
 第一步，先通过MacOs 自带的网络管理把两张网卡的优先级做一个设置，设置未usb网卡优先级>wifi网卡
@@ -29,3 +29,7 @@ https://s2.ax1x.com/2019/08/20/mJRXsP.png)](https://imgchr.com/i/mJRXsP
 新增rule
 [![mJfikD.png](https://s2.ax1x.com/2019/08/20/mJfikD.png)](https://imgchr.com/i/mJfikD)
 https://s2.ax1x.com/2019/08/20/mJfikD.png)](https://imgchr.com/i/mJfikD
+
+然后就搞定了 打开相应APP就可以正常访问了
+
+
